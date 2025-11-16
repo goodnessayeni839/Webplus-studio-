@@ -1,0 +1,95 @@
+:root{
+  --bg:#f5f8fb; --card:#ffffff; --text:#0b1320; --muted:#5b6b78;
+  --accent:#0ea5e9; --accent-2:#7c3aed; --glass:rgba(255,255,255,0.6);
+  --shadow: 0 8px 28px rgba(2,6,23,0.06);
+  --max-width:1100px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(180deg,var(--bg),#eef5fb);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.5}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+
+/* Header */
+.site-header{background:linear-gradient(180deg,rgba(2,6,23,0.85),rgba(2,6,23,0.75));color:#fff;position:sticky;top:0;z-index:60}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;gap:12px;align-items:center}
+.brand-img{width:64px;height:64px;border-radius:10px;object-fit:cover;box-shadow:var(--shadow);border:2px solid rgba(255,255,255,0.08)}
+.brand h1{font-size:1.05rem;margin:0}
+.sub{margin:0;color:#dbeafe;font-size:0.85rem}
+
+/* Navigation */
+.nav{display:flex;align-items:center;gap:12px}
+.nav-list{display:flex;gap:18px;list-style:none}
+.nav-list a{color:#e6eef7;text-decoration:none;font-weight:600}
+.nav-toggle{display:none;background:transparent;border:0;color:#fff;font-size:1.1rem}
+
+/* Hero */
+.hero{padding:48px 0}
+.hero-inner{display:flex;gap:24px;align-items:center;justify-content:space-between}
+.hero-col{flex:1}
+.hero-col h2{font-size:2rem;margin-bottom:8px}
+.lead{color:var(--muted);max-width:640px}
+.hero-images{display:flex;gap:12px;justify-content:center}
+.hero-img{width:140px;height:100px;object-fit:cover;border-radius:8px;box-shadow:var(--shadow);border:2px solid rgba(255,255,255,0.6)}
+
+/* Buttons */
+.btn{display:inline-block;padding:0.6rem 1rem;border-radius:10px;text-decoration:none;font-weight:700;transition:all .18s}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--accent-2);border:2px solid rgba(124,58,237,0.08)}
+.btn.small{padding:0.45rem 0.7rem;font-size:0.9rem}
+
+/* Sections */
+.section{padding:48px 0}
+.bg-soft{background:linear-gradient(180deg,rgba(14,165,233,0.02),transparent)}
+.bg-dark{background:linear-gradient(180deg,rgba(2,6,23,0.9),rgba(2,6,23,0.95));color:#e6eef7}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px;margin-top:18px}
+.skill{background:var(--card);padding:18px;border-radius:10px;text-align:center;box-shadow:var(--shadow)}
+.skill i{font-size:1.5rem;color:var(--accent-600);margin-bottom:8px}
+
+/* Projects */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.project-card{background:var(--card);border-radius:10px;padding:12px;box-shadow:var(--shadow)}
+.project-card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+
+/* Slider */
+.slider{overflow:hidden;border-radius:10px;margin-top:18px;height:220px;box-shadow:var(--shadow);background:linear-gradient(180deg,#fff,#f7fbff)}
+.slider figure{display:flex;gap:0;margin:0;padding:0;animation:scroll 18s linear infinite;will-change:transform}
+.slider figure img{flex:0 0 20%;width:20%;height:220px;object-fit:cover}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:start}
+.contact .muted{color:#dbeafe}
+
+/* Footer */
+.site-footer{padding:18px 0;text-align:center;color:#dbeafe}
+
+/* Text */
+h1,h2,h3,h4{color:var(--text)}
+.center{text-align:center}
+.muted{color:var(--muted)}
+
+/* Keyframes */
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-inner{flex-direction:column}
+  .hero-images{order:2;gap:10px}
+  .hero-img{width:120px;height:90px}
+  .contact-grid{grid-template-columns:1fr}
+  .nav-list{display:none}
+  .nav-toggle{display:inline-block}
+}
+
+@media (max-width:600px){
+  .brand-img{width:52px;height:52px}
+  .hero-col h2{font-size:1.4rem}
+  .slider{height:160px}
+  .slider figure img{height:160px}
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+  .projects-grid{grid-template-columns:1fr}
+}

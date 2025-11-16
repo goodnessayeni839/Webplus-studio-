@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Goodness Ayeni — Frontend Developer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="my com13.jpg" alt="Goodness Ayeni" class="brand-img">
+        <div>
+          <h1>Goodness Ayeni</h1>
+          <p class="sub">Frontend Developer — HTML • CSS • JavaScript</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle menu"><i class="fa fa-bars"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-col">
+          <h2>Hello — I'm Goodness</h2>
+          <p class="lead">A friendly frontend developer ready to build responsive, accessible websites using HTML, CSS and JavaScript. I turn ideas into working interfaces and enjoy collaborating with teams and clients.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contact">Work with me</a>
+            <a class="btn ghost" href="#projects">See projects</a>
+          </div>
+        </div>
+
+        <div class="hero-col hero-images">
+          <img src="my com1.jpg" alt="project 1" class="hero-img">
+          <img src="my com2.jpg" alt="project 2" class="hero-img">
+          <img src="my com4.jpg" alt="project 3" class="hero-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p class="center">I build clean, responsive front-end interfaces using modern techniques. I know HTML, CSS (flexbox, grid, responsive media queries) and JavaScript (DOM, fetch, small interactive components). I'm available for freelance and team work.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section bg-soft">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill"><i class="fab fa-html5"></i><h4>HTML</h4></div>
+          <div class="skill"><i class="fab fa-css3-alt"></i><h4>CSS</h4></div>
+          <div class="skill"><i class="fab fa-js"></i><h4>JavaScript</h4></div>
+          <div class="skill"><i class="fa fa-mobile-alt"></i><h4>Responsive Design</h4></div>
+          <div class="skill"><i class="fa fa-paint-brush"></i><h4>UI Design</h4></div>
+          <div class="skill"><i class="fa fa-accessible-icon"></i><h4>Accessibility</h4></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="my com10.jpg" alt="Project 1">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio built with HTML, CSS and small JS components.</p>
+            <a class="btn small" href="#" target="_blank">View</a>
+          </article>
+
+          <article class="project-card">
+            <img src="my com11.jpg" alt="Project 2">
+            <h3>Company Landing</h3>
+            <p>Landing page for a local business with clear CTAs and responsive sections.</p>
+            <a class="btn small" href="#" target="_blank">View</a>
+          </article>
+
+          <article class="project-card">
+            <img src="my com12.jpg" alt="Project 3">
+            <h3>Gallery Slider</h3>
+            <p>Auto-scrolling image gallery with smooth transitions and accessible controls.</p>
+            <a class="btn small" href="#" target="_blank">View</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="slider" class="section">
+      <div class="container">
+        <h2 class="center">Featured Works</h2>
+        <div class="slider" aria-hidden="false">
+          <figure>
+            <img src="my com10.jpg" alt="">
+            <img src="my com11.jpg" alt="">
+            <img src="my com12.jpg" alt="">
+            <img src="my com4.jpg" alt="">
+            <img src="my com10.jpg" alt="">
+            <img src="my com11.jpg" alt="">
+            <img src="my com12.jpg" alt="">
+            <img src="my com4.jpg" alt="">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>I’m available for projects. Send an email or message on WhatsApp and I’ll reply promptly.</p>
+          <p class="muted">Email: <a href="mailto:goodnessayeni98@gmail.com">goodnessayeni98@gmail.com</a></p>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:goodnessayeni98@gmail.com">Email me</a>
+            <a class="btn ghost" href="https://wa.me/08138521596" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="social">
+          <h3>Follow</h3>
+          <div class="social-icons">
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Goodness Ayeni — Frontend Developer. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
